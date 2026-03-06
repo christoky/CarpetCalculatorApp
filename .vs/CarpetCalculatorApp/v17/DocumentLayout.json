@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UNF\\Spring 2025\\COP 3855 - Web Systems Development\\Assignement\\in-class assignment_C#Programming\\CarpetCalculatorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F9A6E52-53A2-4617-883F-BDA0ED8B2A4E}|CarpetCalculatorApp\\CarpetCalculatorApp.csproj|d:\\unf\\spring 2025\\cop 3855 - web systems development\\assignement\\in-class assignment_c#programming\\carpetcalculatorapp\\carpetcalculatorapp\\carpetcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F9A6E52-53A2-4617-883F-BDA0ED8B2A4E}|CarpetCalculatorApp\\CarpetCalculatorApp.csproj|solutionrelative:carpetcalculatorapp\\carpetcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 106,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarpetCalculator.cs",
+              "DocumentMoniker": "D:\\UNF\\Spring 2025\\COP 3855 - Web Systems Development\\Assignement\\in-class assignment_C#Programming\\CarpetCalculatorApp\\CarpetCalculatorApp\\CarpetCalculator.cs",
+              "RelativeDocumentMoniker": "CarpetCalculatorApp\\CarpetCalculator.cs",
+              "ToolTip": "D:\\UNF\\Spring 2025\\COP 3855 - Web Systems Development\\Assignement\\in-class assignment_C#Programming\\CarpetCalculatorApp\\CarpetCalculatorApp\\CarpetCalculator.cs",
+              "RelativeToolTip": "CarpetCalculatorApp\\CarpetCalculator.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAiwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T13:24:53.064Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
